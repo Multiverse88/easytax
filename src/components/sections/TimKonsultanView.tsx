@@ -56,7 +56,7 @@ export function TimKonsultanView({ tim }: { tim: AnggotaTim[] }) {
                     width={224}
                     height={224}
                     sizes="112px"
-                    className="h-full w-full object-cover grayscale transition-[var(--transition-base)] hover:grayscale-0"
+                    className="h-full w-full object-cover"
                   />
                 </span>
 
