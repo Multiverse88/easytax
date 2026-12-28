@@ -79,9 +79,11 @@ export function TimKonsultanView({ tim }: { tim: AnggotaTim[] }) {
                 </p>
               </div>
 
-              <p className="mt-4 text-[0.88rem] leading-[1.65] text-white/70">
-                {orang.bio}
-              </p>
+              {orang.bio && (
+                <p className="mt-4 text-[0.88rem] leading-[1.65] text-white/70">
+                  {orang.bio}
+                </p>
+              )}
             </li>
           ))}
         </ul>

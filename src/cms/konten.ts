@@ -519,8 +519,6 @@ export async function ambilTim(): Promise<AnggotaTim[]> {
     return res.docs.map((o) => ({
       nama: o.nama,
       jabatan: o.jabatan,
-      lisensi: o.lisensi ?? "BKP",
-      level: o.level ?? "C",
       foto:
         mediaUrl(o.foto, "kartu") ||
         FOTO_TIM_STATIS.get(o.nama) ||

@@ -127,7 +127,7 @@ try {
     if (!prior) {
       await payload.create({
         collection: "tim",
-        data: { nama: item.nama, jabatan: item.jabatan, lisensi: item.lisensi, level: item.level, bio: item.bio, urutan: i + 1 },
+        data: { nama: item.nama, jabatan: item.jabatan, bio: item.bio, urutan: i + 1 },
         overrideAccess: true,
       });
       counts.tim++;
